@@ -1,0 +1,44 @@
+[project]
+name = "object-count-dashboard"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "streamlit>=1.49.1",
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "ruff>=0.13.0",
+    "pytest>=8.4.2",
+    "alizarin-utils[lakefs,polars]>=0.1.1",
+    "polars>=1.33.1",
+    "ultralytics>=8.3.201",
+    "ipykernel>=6.30.1",
+    "plotly>=5.0.0",
+    "opencv-python>=4.8.0",
+    "pillow>=10.0.0",
+]
+
+
+[[tool.uv.index]]
+name = "private-registry"
+url = "https://pkgs.dev.azure.com/zabidou/Alizarin/_packaging/alizarin-utils-feed/pypi/simple/"
+publish-url = "https://pkgs.dev.azure.com/zabidou/Alizarin/_packaging/alizarin-utils-feed/pypi/upload/"
+
+[[tool.uv.index]]
+name = "pypi"
+url  = "https://pypi.org/simple/"
+
+# choose one CUDA index that matches the machine drivers
+[[tool.uv.index]]
+name = "pytorch-cu121"
+url  = "https://download.pytorch.org/whl/cu121"
+
+# or CUDA 12.4:
+# [[tool.uv.index]]
+# name = "pytorch-cu124"
+# url  = "https://download.pytorch.org/whl/cu124"
+
+[tool.uv]
+# optional: keep resolver focused on your current OS while developing
+environments = ["sys_platform == 'win32'"]

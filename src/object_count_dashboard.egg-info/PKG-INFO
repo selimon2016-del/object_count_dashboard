@@ -1,0 +1,42 @@
+Metadata-Version: 2.4
+Name: object-count-dashboard
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.13
+Description-Content-Type: text/markdown
+Requires-Dist: streamlit>=1.49.1
+Requires-Dist: pandas>=2.0.0
+Requires-Dist: numpy>=1.24.0
+Requires-Dist: ruff>=0.13.0
+Requires-Dist: pytest>=8.4.2
+Requires-Dist: alizarin-utils[lakefs,polars]>=0.1.1
+Requires-Dist: polars>=1.33.1
+Requires-Dist: ultralytics>=8.3.201
+Requires-Dist: ipykernel>=6.30.1
+Requires-Dist: plotly>=5.0.0
+Requires-Dist: opencv-python>=4.8.0
+Requires-Dist: pillow>=10.0.0
+
+# Introduction 
+TODO: Give a short introduction of your project. Let this section explain the objectives or the motivation behind this project. 
+
+# Getting Started
+
+1. Install Dependencies
+```bash
+uv sync
+uv pip install -e . 
+```
+
+2. Ensure LakeFS is configured. 
+    * You should have a ./lakectl.yaml in your user home directory. 
+    * Otherwise, follow this Notion guide: https://www.notion.so/LakeFS-23ad846a80e080a28dead1a72a1c3665?v=23ad846a80e080fc9d1c000c5f2267f2&source=copy_link
+
+3. Run the Streamlit App: 
+```bash
+uv run streamlit run main.py
+```
+
+
+# Contribute
+Pull a branch, make your changes, ensure tests pass and linting complete (using `uv run ruff check .`). And then submit a PR. 

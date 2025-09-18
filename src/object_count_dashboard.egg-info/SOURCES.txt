@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+src/3d_measurements/area_calculation.py
+src/3d_measurements/pixel_to_world.py
+src/gui_components/__init__.py
+src/gui_components/sidebar.py
+src/gui_components/visualization/draw_annotated_frames.py
+src/gui_components/visualization/histograms.py
+src/gui_components/visualization/video_player.py
+src/object_count_dashboard.egg-info/PKG-INFO
+src/object_count_dashboard.egg-info/SOURCES.txt
+src/object_count_dashboard.egg-info/dependency_links.txt
+src/object_count_dashboard.egg-info/requires.txt
+src/object_count_dashboard.egg-info/top_level.txt
+src/preprocessing/fastsam_processing.py
+src/preprocessing/lakefs_init.py
